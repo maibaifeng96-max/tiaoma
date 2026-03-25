@@ -1,0 +1,10 @@
+﻿file_name,candidate_count,best_variant,best_score,best_refined,output_subdir
+data_acc001.png,6,06_binary_otsu_inv,1.2957,1,data_acc001
+data_acc001_f.png,4,06_binary_otsu_inv,2.2129,0,data_acc001_f
+data_anuerror.png,18,06_binary_otsu_inv,2.1528,0,data_anuerror
+data_anuerror2.png,24,06_binary_otsu_inv,2.2054,0,data_anuerror2
+data_decodeerror.png,1,06_binary_otsu_inv,0.9492,1,data_decodeerror
+data_gnuerror.png,94,06_binary_otsu_inv,2.1011,0,data_gnuerror
+data_test001.png,1,06_binary_otsu_inv,1.9868,0,data_test001
+data_test011.png,1,04_binary_mean_inv,2.0058,1,data_test011
+data_test_decodeerror.png,2,06_binary_otsu_inv,1.2751,1,data_test_decodeerror

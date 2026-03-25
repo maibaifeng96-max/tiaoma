@@ -1,0 +1,10 @@
+﻿file_name,candidate_count,crop_applied,chosen_polarity,validation_pass,estimated_rows,estimated_cols,overall_fill,output_subdir
+data_acc001.png,6,1,dark_modules,1,18,18,0.5011,data_acc001
+data_acc001_f.png,4,1,dark_modules,1,10,16,0.561,data_acc001_f
+data_anuerror.png,18,1,dark_modules,1,22,22,0.5508,data_anuerror
+data_anuerror2.png,24,1,dark_modules,1,22,22,0.5145,data_anuerror2
+data_decodeerror.png,1,1,dark_modules,1,18,18,0.5847,data_decodeerror
+data_gnuerror.png,94,1,dark_modules,1,18,18,0.5217,data_gnuerror
+data_test001.png,1,1,dark_modules,1,14,14,0.511,data_test001
+data_test011.png,1,1,dark_modules,1,16,16,0.494,data_test011
+data_test_decodeerror.png,2,1,dark_modules,1,18,18,0.5891,data_test_decodeerror

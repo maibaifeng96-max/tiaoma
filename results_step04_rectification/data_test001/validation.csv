@@ -1,0 +1,17 @@
+﻿key,value
+chosen_polarity,dark_modules
+validation_pass,1
+score,1.8852
+solid_pair_index,3
+overall_fill,0.5110
+quadrant_min_fill,0.4644
+quadrant_max_fill,0.5927
+max_side_density,0.9264
+crop_applied,1
+crop_area_ratio,0.9025
+estimated_rows,14
+estimated_cols,14
+timing_rows,14
+timing_cols,14
+pitch_rows,14
+pitch_cols,14
